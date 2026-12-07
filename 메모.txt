@@ -79,3 +79,7 @@ Synthetic Event 이벤트
 
 React가 DOM 건드리는데 사용자가 DOM을 중복 컨트롤할 경우 일어나지 않거나 충돌 가능성 높음
 
+사용률은 높지만 결과에 대한 신뢰는 낮음 (2025 기준)
+출처: Stack Overflow Developer Survey 2025 
+
+AI가 생성한 코드나 서비스는 보안을 신경쓰지 못하는 경우가 많음 이 부분은 필히 검토 필요
