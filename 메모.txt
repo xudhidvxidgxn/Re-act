@@ -35,3 +35,20 @@ Git 리포 만들기
 - git config --global user.email "깃허브 가입한 메일"
 - git push --set-upstream origin master
 
+React (from Meta) 
+- 2013~ JS 기반 라이브러리 
+    - Meta가 개발, 2016년 메이저 런칭 
+- SPA Single Page Application 
+    - 처음에 한 번 로딩, 이후 앱처럼 자연스럽게 이동 
+- State 상태 관리 
+    - 상태가 바뀌면 화면이 다시 그려짐 
+- Component 컴포넌트 기반 
+    - 코드 재사용과 렌더링 최적화 
+    
+deprecated. -> 더 이상 지원 안함
+
+NPM, NPX, Vite 
+- NPM Node Package Manager 
+- 
+
+linter: 코드 작성 취향
