@@ -31,4 +31,7 @@ IT 서비스를 이루는 4가지
 Git 리포 만들기 
 - git init 
 - git remote add origin [링크]
-- 
+- git commit -m "test" 
+- git push 
+- git push --set-upstream origin master
+
