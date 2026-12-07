@@ -69,3 +69,13 @@ components 폴더
 - 컴포넌트는 대문자로 시작 (Counter.jsx)
 확장자
 - JSX를 쓰는 파일은 .jsx
+
+React Development Tools 확인하기
+view setting - Highlight updates when components render
+
+Synthetic Event 이벤트 
+- target이 메인으로 가져옴 
+- value 값이 있음
+
+React가 DOM 건드리는데 사용자가 DOM을 중복 컨트롤할 경우 일어나지 않거나 충돌 가능성 높음
+
