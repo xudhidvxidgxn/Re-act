@@ -1,3 +1,4 @@
+I. 1일차
 React
 김 영 재 선생님
 
@@ -83,3 +84,19 @@ React가 DOM 건드리는데 사용자가 DOM을 중복 컨트롤할 경우 일�
 출처: Stack Overflow Developer Survey 2025 
 
 AI가 생성한 코드나 서비스는 보안을 신경쓰지 못하는 경우가 많음 이 부분은 필히 검토 필요
+
+II. 2일차 
+부모 자식 관계 
+- 자식부터 렌더링한 후 부모가 렌더링됨 
+(mount).
+렌더링은 자식이 되면 부모도 같이 됨. 
+
+useEffect라는 함수는 매개변수 두개를 쓰고 있음
+useEffect(setup, dependencies?) => dependencies는 감지할 상태들의 배열을 받음
+
+Routing
+index.html 에서 시작되어 JS가 주관하는 React
+- npm install react-router-dom 으로 설치
+
+App.jsx(tsx)에는 Routing만 넣어 놓음 
+각자 까보면 페이지 들어 있고 컴포넌트 들어 있고
