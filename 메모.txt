@@ -100,3 +100,28 @@ index.html 에서 시작되어 JS가 주관하는 React
 
 App.jsx(tsx)에는 Routing만 넣어 놓음 
 각자 까보면 페이지 들어 있고 컴포넌트 들어 있고
+
+Tailwindcss
+- css 속성 없이 이미 선언되어 있는 class 이름으로 속성을 부여함
+- npm install tailwindcss @tailwindcss/vite
+
+1. vite 프로젝트 생성 
+npm create vite@latest -> project name 아무거나 적고 react, javascript, eslint, install&start -> yes 
+2. Counter Page로 하나 제작 state 사용해서 +1 버튼눌러서 증가하는거까지만 
+3. Counter Page -> App.jsx -> Routing (/counter) 
+4. 지정되지않은 링크 접속시 -> 404 tailwind 
+
+- 설치 필요한게 react-router-dom tailwind 
+-> main.jsx BrowserRouter 태그로 App 태그 감싸기 
+-> App.jsx Routes 태그 안에 Route 태그들로 라우팅 
+
+Shadcn[https://ui.shadcn.com/docs/components]
+ - design system 검색하면 뭐 여러 가지 나오는데 회사마다 design system 이 있음.
+ - 엄청 뜬 게 AI 나오고 나서 뜨기 시작함 
+ - AI가 프론트 개발하다 보면 shadcn이 거의 디폴트
+ - 설치 과정: CLI 이용한 설치 방식이 있음. pnpm, npm, yarn, bun 있음. 
+    - yarn이나 npm 많이 씀 
+ - npx shadcn@latest init -t vite (npx는 패키지 바로 실행, npm은 패키지 매니저(설치))
+ - recommended , 프리셋은 아무거나 해도 됨 (맨 위) , 
+
+status code
